@@ -1,4 +1,4 @@
-# 🛰️ Lunar Terrain Analysis — Chandrayaan-3 Lander Imager (LIM)
+# 🛰️ Lunar Terrain Analysis — Chandrayaan-3 Lander Imager
 
 A reproducible image processing pipeline for **lunar surface analysis** using **Chandrayaan-3 Lander Imager** (PDS4 format) datasets.  
 This research applies **grayscale conversion**, **histogram equalization**, **Canny edge detection**, and **morphological processing** to extract and study surface features such as **craters, ridges, and rilles**.
